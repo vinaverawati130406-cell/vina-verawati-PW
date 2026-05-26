@@ -1,0 +1,119 @@
+body{
+font-family: Arial;
+margin:0;
+background:#f4f6f9;
+}
+
+/* NAVBAR */
+
+nav{
+display:flex;
+justify-content:space-between;
+align-items:center;
+background:#34495e;
+padding:15px 40px;
+}
+
+.logo{
+color:white;
+}
+
+.menu a{
+text-decoration:none;
+color:white;
+margin-left:20px;
+padding:8px 15px;
+border-radius:5px;
+}
+
+.menu a:hover{
+background:#3498db;
+}
+
+/* HOME */
+
+.home{
+text-align:center;
+padding:60px;
+background:#ecf0f1;
+}
+
+.foto{
+width:150px;
+height:150px;
+border-radius:50%;
+object-fit:cover;
+}
+
+/* CARD */
+
+.card{
+background:white;
+width:80%;
+margin:40px auto;
+padding:30px;
+border-radius:10px;
+box-shadow:0px 4px 10px rgba(0,0,0,0.1);
+}
+
+/* LIST */
+
+ul{
+list-style:none;
+padding:0;
+}
+
+ul li{
+padding:8px;
+}
+
+/* TABLE */
+
+table{
+width:100%;
+border-collapse:collapse;
+margin-top:20px;
+}
+
+table, th, td{
+border:1px solid #ddd;
+padding:10px;
+text-align:center;
+}
+
+th{
+background:#87ecdb;
+color:white;
+}
+
+/* SKILL BAR */
+
+.skill{
+background:#ddd;
+border-radius:20px;
+}
+
+.skill div{
+height:20px;
+border-radius:20px;
+}
+
+.html{
+width:80%;
+background:#e67e22;
+}
+
+.css{
+width:70%;
+background:#2ecc71;
+}
+
+/* FOOTER */
+
+footer{
+text-align:center;
+background:#34495e;
+color:white;
+padding:15px;
+margin-top:40px;
+}
